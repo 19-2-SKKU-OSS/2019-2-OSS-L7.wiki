@@ -1,7 +1,7 @@
-Welcome to the 2019-2-OSS-L7 wiki!
+# Welcome to the 2019-2-OSS-L7 wiki!
 
-.
+## Activity Log
 
-We add, fix, and edit algorithm projects.
-
-Original project's github link -> https://github.com/keon/algorithms
+| Date | Activities | Association tag |
+| :---: | :--- | :---: |
+| 10/30 | Select topics  | None |
