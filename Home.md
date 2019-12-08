@@ -5,6 +5,6 @@
 
 ## Activity Log
 
-| Date | Activities | Association tag |
+| Weeks | Activities | Association tag |
 | :---: | :--- | :---: |
-| 10/30 | Select topics  | None |
+| 9th | Select topics  | None |
